@@ -1,4 +1,4 @@
-import FormBorrowers from "../../components/forms/formBorrowers";
+import FormBorrowers from "../../components/forms/FormBorrowers";
 
 
 const AddBorrower = () => {
